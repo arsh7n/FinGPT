@@ -63,3 +63,7 @@ Go to [http://localhost:8501](http://localhost:8501) to use the app.
 - Credit scoring is a simulation for educational purposes.
 
 ---
+
+## License
+
+MIT
